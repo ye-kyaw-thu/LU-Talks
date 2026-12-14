@@ -322,6 +322,6 @@ Speaker: **Dr. Ye Kyaw Thu**
 (Core-AI Research Team, NECTEC, Thailand)  
 Date: **29 November 2026**  
 Time: 10:00 (Myanmar Time), 10:30 (Thailand Time)  
-Poster: [LU_talk_chet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/poster/LU_talk_chet.pdf)  
-Slide: [LCCL_Peerachet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/slide/LCCL_Peerachet.pdf)   
+Poster: [LU-Talk-KidBright-Text-29Nov2026.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/poster/LU-Talk-KidBright-Text-29Nov2026.pdf)  
+Slide: []()   
 
