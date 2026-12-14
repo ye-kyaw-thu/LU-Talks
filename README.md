@@ -315,5 +315,13 @@ Speaker: **Mr. Peerachet Porkaew**
 Date: **6 Sept 2026**  
 Time: 13:00 to 14:00 (Thailand Time)  
 Poster: [LU_talk_chet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/poster/LU_talk_chet.pdf)  
+Slide: [LCCL_Peerachet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/slide/LCCL_Peerachet.pdf)
+
+39. Title: **KidBright-Text: A Multilingual Text-and-Block Programming Extension for Embedded Computing Education**  
+Speaker: **Dr. Ye Kyaw Thu**  
+(Core-AI Research Team, NECTEC, Thailand)  
+Date: **29 November 2026**  
+Time: 10:00 (Myanmar Time), 10:30 (Thailand Time)  
+Poster: [LU_talk_chet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/poster/LU_talk_chet.pdf)  
 Slide: [LCCL_Peerachet.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/slide/LCCL_Peerachet.pdf)   
 
