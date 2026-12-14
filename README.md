@@ -323,5 +323,5 @@ Speaker: **Dr. Ye Kyaw Thu**
 Date: **29 November 2026**  
 Time: 10:00 (Myanmar Time), 10:30 (Thailand Time)  
 Poster: [LU-Talk-KidBright-Text-29Nov2026.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/poster/LU-Talk-KidBright-Text-29Nov2026.pdf)  
-Slide: []()   
+Slide: [KidBright-Text_LU-Talk.pdf](https://github.com/ye-kyaw-thu/LU-Talks/blob/main/slide/KidBright-Text_LU-Talk.pdf)   
 
